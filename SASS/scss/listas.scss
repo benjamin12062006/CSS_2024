@@ -1,0 +1,21 @@
+body{
+    background: #8e8a8a;
+}
+
+$colores: blue, red, green, yellow, orange, pink;
+$colores2: indigo, black, white;
+h1 {
+    color: nth($colores, 4);
+}
+
+$coloreTotales: join($colores, $colores2, comma);
+
+h1{
+    color: nth($coloreTotales, 7);
+}
+
+$agregarElemento : append($coloresTotales, silver , comma );
+
+h1 {
+    color: nth($agregarElemento, 6);
+}

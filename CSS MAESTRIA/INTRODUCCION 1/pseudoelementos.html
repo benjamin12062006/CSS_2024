@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        span::before{
+            content: "Hola";
+            color: red;
+            font-size: 4em;
+        }
+        span::after{
+            content: 'como estas';
+            color: blue;
+        }
+
+        p::first-letter{
+            font-size: 30px;
+        }
+        p::first-line{
+            color: red;
+        }
+
+        ul li::marker{
+            color: violet;
+        }
+        input::placeholder{
+            color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <span></span>
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Amet ex laboriosam vel nostrum hic cumque dolorem enim fuga ipsa numquam distinctio deserunt nihil sequi facere provident quibusdam minima, ratione suscipit.</p>
+
+
+    <ul>
+         <li>Elemento</li>
+         <li>Elemento</li>
+         <li>Elemento</li>
+    </ul>
+
+
+    <input type="text" placeholder="Escribe tu nombre">
+</body>
+</html>

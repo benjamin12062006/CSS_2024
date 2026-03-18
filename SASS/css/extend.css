@@ -1,0 +1,17 @@
+.contenedor, .contenedor-green, .contenedor-blue, .contenedor-red {
+  display: inline-block;
+  width: 300px;
+  border: 1px solid #000;
+  padding: 40px;
+  margin: 10px;
+}
+
+.contenedor-blue {
+  border-color: blue;
+}
+
+.contenedor-green {
+  border-color: green;
+}
+
+/*# sourceMappingURL=extend.css.map */

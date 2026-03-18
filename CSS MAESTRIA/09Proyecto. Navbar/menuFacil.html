@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Menu simple</title>
+  <link rel="stylesheet" href="fontawesome/css/all.css">
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 45px;
+    background: aqua;
+  }
+
+  nav a {
+    width: 30px;
+    height: 30px;
+    color: #989898;
+    /*backdrop-filter: contrast(90.25%);*/
+    text-decoration: none;
+    font-size: 20px ;
+    margin: 0 50px;
+    border-radius:50% ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition:  all .5s;
+  }
+  nav a:hover{
+    background: rgba(0, 0, 0, 0.1);
+    box-shadow:  0 0 10px 5px rgba(0, 0, 0, 0.1); /* desplazamiento-x desplazamiento-y radio-desenfoque radio-expansion color */
+    color: white;
+  }
+
+</style>
+
+<body>
+
+
+<!-- Utilizamos fontawesome para los icono y deiseño -->
+<nav>
+  <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+  <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+  <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+  <a href="https://www.twitch.tv" target="_blank"><i class="fab fa-twitch"></i></a>
+</nav>
+
+
+</body>
+</html>

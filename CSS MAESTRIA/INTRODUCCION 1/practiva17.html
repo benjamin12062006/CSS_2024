@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+
+     <style>
+          *{
+               margin: 0;
+               padding: 0;
+               box-sizing: border-box;
+          }   
+          body{
+            width:100% ;
+            height: 100vh;
+            background:url(img/background11.jpg) ;
+            background-size: cover;
+            background-position: center center;
+            overflow: hidden;
+          }
+          span{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 4px;
+            height: 4px;
+            background: #FFF;
+            border-radius: 50%;
+            box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.1),
+                        0 0 0 18px rgba(255, 255, 255, 0.1) ;
+            animation: animate 3s linear infinite;
+
+          }
+          span::before{
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 1px;
+            background: linear-gradient(90deg, #FFF, transparent);
+
+          }
+          @keyframes animate{
+            0%{
+              transform: rotate(315deg) translateX(0);
+              opacity: 1;
+          }
+            70%{
+              transform: rotate(315deg);
+              opacity: 1;
+          }
+            100%{
+                transform: rotate(315deg) translateX(-1000px);
+                opacity: 0;
+            }
+        }
+        span:nth-child(1){
+            top: 0;
+            right: 0;
+            left: initial;
+            animation-delay: 0;
+            animation-duration:1s ;
+        }
+        span:nth-child(2){
+            top: 80px;
+            right: 0;
+            left: initial;
+            animation-delay: 0.2;
+            animation-duration:3s ;
+        }
+        span:nth-child(3){
+            top: 0px;
+            right: 800px;
+            left: initial;
+            animation-delay: 0.6;
+            animation-duration:1.5s ;
+        }
+        
+        span:nth-child(4){
+            top: 0;
+            right: 180px;
+            left: initial;
+            animation-delay: 0.4s;
+            animation-duration: 2s;
+       }
+
+       span:nth-child(5){
+            top: 0;
+            right: 400px;
+            left: initial;
+            animation-delay: 0.8s;
+            animation-duration: 2.5s;
+       }
+
+       span:nth-child(6){
+            top: 0;
+            right: 600px;
+            left: initial;
+            animation-delay: 1s;
+            animation-duration: 3s;
+       }
+
+       span:nth-child(7){
+            top: 300px;
+            right: 0;
+            left: initial;
+            animation-delay: 1.2s;
+            animation-duration: 1.75s;
+       }
+
+       span:nth-child(8){
+            top: 0;
+            right: 700px;
+            left: initial;
+            animation-delay: 1.4s;
+            animation-duration: 1.25s;
+       }
+
+       span:nth-child(9){
+            top: 0;
+            right: 1000px;
+            left: initial;
+            animation-delay: 0.75s;
+            animation-duration: 2.25s;
+       }
+
+       span:nth-child(10){
+            top: 0;
+            right: 450px;
+            left: initial;
+            animation-delay: 2.75s;
+            animation-duration: 2.25s;
+       }
+
+       span:nth-child(11) {
+        top: 0;
+        right: 1150px; /* Puedes cambiar este valor según tu necesidad */
+        left: initial;
+        animation-delay: 3.7s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 2.3s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(12) {
+        top: 0;
+        right: 1200px; /* Puedes cambiar este valor según tu necesidad */
+        left: initial;
+        animation-delay: 1.8s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 0.7s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(13) {
+        top: 0;
+        right: 1250px; /* Puedes cambiar este valor según tu necesidad */
+        left: initial;
+        animation-delay: 2.4s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 3.9s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(14) {
+        top: 0;
+        right: 1300px; /* Puedes cambiar este valor según tu necesidad */
+        left: initial;
+        animation-delay: 0.9s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 2.1s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(15) {
+        top: 0;
+        right: 1350px; /* Puedes cambiar este valor según tu necesidad */
+        left: initial;
+        animation-delay: 3.3s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 1.2s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(16) {
+        top: 0;
+        right: 1400px; /* Puedes cambiar este valor según tu necesidad */
+        left: initial;
+        animation-delay: 1.3s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 2.8s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(17) {
+        top: 0;
+        right: 1450px; /* Puedes cambiar este valor según tu necesidad */
+        left: initial;
+        animation-delay: 0.2s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 4s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    /* Continúa hasta el span:nth-child(20) */
+    span:nth-child(18) {
+        top: 0;
+        left: 1450px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 1.7s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 2.5s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(19) {
+        top: 0;
+        left: 1400px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 2.3s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 1.8s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(20) {
+        top: 0;
+        left: 1350px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 0.8s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 3.2s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(21) {
+        top: 0;
+        left: 1300px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 3.2s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 0.9s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(22) {
+        top: 0;
+        left: 1250px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 1.2s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 2.7s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(23) {
+        top: 0;
+        left: 1200px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 2.8s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 1.3s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(24) {
+        top: 0;
+        left: 1150px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 0.7s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 2.1s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(25) {
+        top: 0;
+        left: 1100px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 3.5s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 1.6s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(26) {
+        top: 0;
+        left: 1050px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 0.4s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 2.9s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    span:nth-child(27) {
+        top: 0;
+        left: 1000px; /* Puedes cambiar este valor según tu necesidad */
+        right: initial;
+        animation-delay: 2.1s; /* Puedes cambiar este valor según tu necesidad */
+        animation-duration: 1.2s; /* Puedes cambiar este valor según tu necesidad */
+    }
+    
+    /* Continúa según sea necesario */
+    
+
+     </style>
+
+</head>
+<body>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+     <span></span>
+
+</body>
+</html>

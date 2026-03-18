@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        input[type="text"]{
+            background: rgb(18, 164, 164);
+        }
+        a[href="https://www.google.com"]{
+            color: orange;
+        }
+        a[href*="example"]{
+            color: red;
+        }
+        a[href^="https"]{
+            color: rgb(12, 142, 86);
+        }
+        a[href$="org"]{
+            color: rgb(190, 59, 26);
+        }
+
+
+    </style>
+</head>
+<body>
+    <input type="text">
+    <input type="number">
+    <input type="text">
+    <input type="text">
+    <input type="email">
+
+    <li><a href="https://www.google.com">Google</a></li>
+    <li><a href="https://www.udemy.com">Udemy</a></li>
+    <li><a href="https://www.example.com">Sitio web 1</a></li>
+    <li><a href="https://www.example.org">Sitio web 2</a></li>
+    <li><a href="https://www.example.net">Sitio web 3</a></li>
+</body>
+</html>

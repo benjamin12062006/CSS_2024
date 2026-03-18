@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.my-element {
+  background: white;
+  @media (prefers-color-scheme: dark) {
+    background: black;
+  }
+}
+
+.my-element {
+  background: white;
+  @variant dark {
+    @variant hover {
+      background: black;
+    }
+  }
+}

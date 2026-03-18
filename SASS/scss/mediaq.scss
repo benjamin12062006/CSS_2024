@@ -1,0 +1,42 @@
+
+$desktop: "(max-width: 1200px)";
+$tablets: "(max-width: 600px)";
+$phones: "(max-width: 400px)";
+
+@mixin desktop {
+    @media screen and #{$desktop}{
+        @content
+    };
+}
+@mixin tablet {
+
+    @media screen and #{$tablets} {
+        @content
+    };
+}
+
+@mixin phone {
+    @media screen and #{$phones}{
+        @content;
+    }
+}
+
+p{
+    font-size: 80px;
+    color: lightgreen;
+
+    @include desktop(){
+        font-size: 80px;
+        color: lightgreen;
+    }
+
+    @include tablet(){
+        font-size: 60px;
+        color: lightblue;
+    }
+
+    @include phone(){
+        font-size: 40px;
+        color: lightcoral;
+    }
+}

@@ -1,0 +1,24 @@
+p {
+  font-size: 80px;
+  color: lightgreen;
+}
+@media screen and (max-width: 1200px) {
+  p {
+    font-size: 80px;
+    color: lightgreen;
+  }
+}
+@media screen and (max-width: 600px) {
+  p {
+    font-size: 60px;
+    color: lightblue;
+  }
+}
+@media screen and (max-width: 400px) {
+  p {
+    font-size: 40px;
+    color: lightcoral;
+  }
+}
+
+/*# sourceMappingURL=mediaq.css.map */

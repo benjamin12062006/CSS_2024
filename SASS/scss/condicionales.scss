@@ -1,0 +1,84 @@
+
+
+$color: azul;
+
+h1{
+    @if ($color == azul){
+        color: blue;
+    }
+    @else if ($color == verde){
+        color: green;
+    }
+    @else{
+        color: purple;
+    }
+}
+
+
+
+@mixin condicional($color){
+    background: $color;
+
+    @if ($color == red){
+        border: 5px solid #740000;
+    }
+    @else if ($color == blue){
+        border: 5px solid #004740;
+    }
+    @else if ($color == green){
+        border: 5px solid #004740;
+    }
+    @else if ($color == yellow){
+        border: 5px solid #747400;
+    }
+    @else if ($color == orange){
+        border: 5px solid #740000;
+    }
+    @else {
+        border: 5px solid #000;
+    }
+
+}
+
+
+
+
+
+
+
+
+.box{
+     width: 200px;
+     height: 200px;
+     display: inline-block;
+}
+
+.box1{
+     @extend .box;
+     @include condicional(blue);
+}
+
+.box2{
+     @extend .box;
+     @include condicional(green);
+}
+
+.box3{
+     @extend .box;
+     @include condicional(yellow);
+}
+
+.box4{
+     @extend .box;
+     @include condicional(orange);
+}
+
+.box5{
+     @extend .box;
+     @include condicional(red);
+}
+
+.box6{
+     @extend .box;
+     @include condicional(negro);
+}

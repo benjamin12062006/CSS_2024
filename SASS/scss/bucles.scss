@@ -1,0 +1,47 @@
+
+@for $i from 1 through 9 {
+    h#{$i}{
+        font: {
+            size: 16px;
+            weight: bold;
+        };
+    }
+}
+
+$i: 6;
+
+@while $i > 0 {
+    h#{$i} {
+        font-size: $i * 2em;
+    }
+    $i: $i - 1;
+}
+
+
+$colores: (#0000ff, azul),
+           (#00ff00, verde),
+           (#ff0000, rojo),
+           (#ffff00, amarillo),
+           (#00ffff, cyan),
+           (#ff00ff, magenta);
+
+@each $clave, $valor in $colores {
+    .text-#{$valor} {
+        color: $clave;
+    }
+}
+
+
+
+.box{
+     width: 200px;
+     height: 200px;
+     display: inline-block;
+     border: 1px solid #ccc;
+}
+
+@for $i from 1 through 20 {
+    .box:nth-child(#{$i}){
+        background: lighten($color: black, $amount: $i * 5%);
+    }
+}

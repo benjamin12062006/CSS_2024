@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Selecciona varios elementos y les establece una fuente de 40px */
+        /* h1, .elemento1, .elemento2 {
+            font-size: 40px;
+        } */
+
+        /* Cambia el color de todo el texto del body a aliceblue */
+        /* body {
+            color: aliceblue;
+        } */
+
+        /* Cambia el color de los elementos específicos */
+        /* #contenedor p, #contenedor h2 {
+            color: blueviolet;
+        }
+        #contenedor2 ul li a {
+            color: yellow;
+        }
+        #contenedor2 a {
+            color: yellow;
+        } */
+
+        /* Selecciona los elementos hijos específicos */
+        /* .contenedor > div > h1 {
+            color: green;
+        } */
+
+        /* Selecciona los hermanos span específicos */
+        /* .articulo h1 ~ span {
+            color: brown;
+        }
+        .articulo h1 + span {
+            color: red;
+        } */
+
+        /* Pseudoclases */
+        /* Enlaces no visitados */
+
+        /*
+        a:link {
+            color: orange;
+        }
+
+        /* Enlaces visitados */
+        /*
+        a:visited {
+            color: violet;
+        }
+        //cundo seleccionas un selector
+        input:focus{
+            background: greenyellow;
+        }
+        a:hover{
+            color:aqua;
+            font-size: 2rem;
+        }
+        //todos los parrafos menos .parrafo
+        p:not(.parrafo){
+            color: blue;
+        }
+        */
+
+    </style>
+</head>
+<body>
+    <!-- Encabezado -->
+    <h1>HOLAMINDO</h1>
+    <!-- Título de nivel 2 -->
+    <H2 class="elemento1">Lorem, ipsum dolor.</H2>
+    <!-- Párrafo -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum eaque voluptates reprehenderit facere blanditiis, harum quidem optio natus impedit odio nam quos est, autem alias perspiciatis molestias voluptatum. Explicabo, magni.</p>
+    <!-- Enlace -->
+    <a href="" class="elemento2">enlace</a>
+    <!-- Entrada de texto -->
+    <input type="text">
+    <!-- Salto de línea -->
+    <br>
+
+    <!-- Encabezado -->
+    <h1>HOLAMINDO</h1>
+    <!-- Título de nivel 2 -->
+    <H2 class="elemento2">Lorem, ipsum dolor.</H2>
+    <!-- Párrafo -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum eaque voluptates reprehenderit facere blanditiis, harum quidem optio natus impedit odio nam quos est, autem alias perspiciatis molestias voluptatum. Explicabo, magni.</p>
+    <!-- Enlace -->
+    <a href="" class="elemento2">enlace</a>
+    <!-- Entrada de texto -->
+    <input type="text">
+    <!-- Salto de línea -->
+    <br>
+
+    <!-- Contenedor -->
+    <div id="contenedor">
+        <!-- Encabezado -->
+        <h1>HOLAMINDO</h1>
+        <!-- Título de nivel 2 -->
+        <H2 class="">Lorem, ipsum dolor.</H2>
+        <!-- Párrafo -->
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum eaque voluptates reprehenderit facere blanditiis, harum quidem optio natus impedit odio nam quos est, autem alias perspiciatis molestias voluptatum. Explicabo, magni.</p>
+        <!-- Enlace -->
+        <a href="" class="elemento2">enlace</a>
+        <!-- Entrada de texto -->
+        <input type="text">
+        <!-- Salto de línea -->
+        <br>
+    </div>
+
+    <!-- Contenedor -->
+    <div id="contenedor2" class="contenedor">
+        <!-- Lista -->
+        <ul>
+            <!-- Elemento de lista -->
+            <li>
+                <!-- Enlace -->
+                <a href="">Elemento </a>
+            </li>
+            <li>
+                <!-- Enlace -->
+                <a href="">Elemento </a>
+            </li>
+            <li>
+                <!-- Enlace -->
+                <a href="">Elemento </a>
+            </li>
+        </ul>
+        <!-- Div -->
+        <div>
+            <!-- Encabezado -->
+            <h1>Título dentro de div que es un div</h1>
+        </div>
+        <!-- Div -->
+        <div>
+            <!-- Encabezado -->
+            <h1>Título dentro de div que es un div</h1>
+            <!-- Div -->
+            <div>
+                <!-- Encabezado -->
+                <h1>Lorem ipsum dolor sit.</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- Div -->
+    <div class="articulo">
+        <!-- Encabezado -->
+        <h1>Hola</h1>
+        <!-- Span -->
+        <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo reprehenderit rem maiores ab repellat!</span>
+        <!-- Span -->
+        <span>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus!</span>
+        <!-- Párrafo -->
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa similique alias autem quidem maiores, tenetur tempore error! Excepturi iusto deserunt eaque pariatur facere, veritatis, molestias libero sit omnis magnam incidunt.</p>
+    </div>
+
+    <!-- Enlace -->
+    <a href="">Este es enlace</a>
+    <!-- Entrada de texto -->
+    <input type="text">
+    <!-- Salto de línea -->
+    <br>
+    <!-- Salto de línea -->
+    <br>
+
+    <!-- Párrafo -->
+    <p class="parrafo">Lorem ipsum dolor sit met consectetur adipisicing elit. Fuga dolor voluptatem, veritatis voluptate sint numquam eos praesentium consequuntur quas totam. Atque fuga ex nobis amet consectetur, illum fugiat officiis soluta.</p>
+
+    <!-- Párrafo -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, debitis odit! Soluta odio reprehenderit nobis.</p>
+</body>
+</html>
